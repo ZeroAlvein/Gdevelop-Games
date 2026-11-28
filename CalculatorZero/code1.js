@@ -6827,7 +6827,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30246020);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23784012);
 }
 }
 }
@@ -6854,7 +6854,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30247196);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23785332);
 }
 }
 }
@@ -6875,7 +6875,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad0");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30248164);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23785540);
 }
 }
 if (isConditionTrue_0) {
@@ -6900,7 +6900,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30249308);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23787140);
 }
 }
 }
@@ -6927,7 +6927,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30250508);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23788180);
 }
 }
 }
@@ -6948,7 +6948,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad1");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30251452);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23788924);
 }
 }
 if (isConditionTrue_0) {
@@ -6973,7 +6973,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30252596);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23790004);
 }
 }
 }
@@ -7000,7 +7000,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30253764);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23791028);
 }
 }
 }
@@ -7021,7 +7021,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad2");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30254636);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23791868);
 }
 }
 if (isConditionTrue_0) {
@@ -7046,7 +7046,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30255780);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23792948);
 }
 }
 }
@@ -7073,7 +7073,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30256948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23793972);
 }
 }
 }
@@ -7094,7 +7094,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad3");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30257892);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23794140);
 }
 }
 if (isConditionTrue_0) {
@@ -7119,7 +7119,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30259036);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23795756);
 }
 }
 }
@@ -7146,7 +7146,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30260204);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23796780);
 }
 }
 }
@@ -7167,7 +7167,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad4");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30261148);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23796948);
 }
 }
 if (isConditionTrue_0) {
@@ -7192,7 +7192,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30262292);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23798564);
 }
 }
 }
@@ -7219,7 +7219,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30263460);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23799732);
 }
 }
 }
@@ -7240,7 +7240,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad5");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30264404);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23798732);
 }
 }
 if (isConditionTrue_0) {
@@ -7265,7 +7265,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30265548);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23801516);
 }
 }
 }
@@ -7292,7 +7292,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30266716);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23802540);
 }
 }
 }
@@ -7313,7 +7313,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad6");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30267660);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23802708);
 }
 }
 if (isConditionTrue_0) {
@@ -7338,7 +7338,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30268804);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23804324);
 }
 }
 }
@@ -7365,7 +7365,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30269972);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23805348);
 }
 }
 }
@@ -7386,7 +7386,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad7");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30270916);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23805516);
 }
 }
 if (isConditionTrue_0) {
@@ -7411,7 +7411,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30272060);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23807132);
 }
 }
 }
@@ -7438,7 +7438,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30273228);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23808156);
 }
 }
 }
@@ -7459,7 +7459,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad8");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30274172);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23808324);
 }
 }
 if (isConditionTrue_0) {
@@ -7484,7 +7484,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30193468);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23809940);
 }
 }
 }
@@ -7511,7 +7511,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30262108);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23810964);
 }
 }
 }
@@ -7532,7 +7532,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Numpad9");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30250364);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23811132);
 }
 }
 if (isConditionTrue_0) {
@@ -7551,7 +7551,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Period");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30221116);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23812468);
 }
 }
 if (isConditionTrue_0) {
@@ -7570,7 +7570,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Comma");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30274308);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23813268);
 }
 }
 if (isConditionTrue_0) {
@@ -7589,7 +7589,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Add");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30170180);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23816124);
 }
 }
 if (isConditionTrue_0) {
@@ -7608,7 +7608,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "NumpadAdd");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30156692);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23817436);
 }
 }
 if (isConditionTrue_0) {
@@ -7646,7 +7646,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30102764);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23818804);
 }
 }
 }
@@ -7666,7 +7666,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Subtract");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29846916);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23819604);
 }
 }
 if (isConditionTrue_0) {
@@ -7685,7 +7685,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "NumpadSubtract");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29794604);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23820148);
 }
 }
 if (isConditionTrue_0) {
@@ -7710,7 +7710,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29782620);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23821412);
 }
 }
 }
@@ -7731,7 +7731,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Multiply");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29747996);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23821580);
 }
 }
 if (isConditionTrue_0) {
@@ -7750,7 +7750,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "NumpadMultiply");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29737948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23821924);
 }
 }
 if (isConditionTrue_0) {
@@ -7788,7 +7788,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29684340);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23824324);
 }
 }
 }
@@ -7827,7 +7827,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29552708);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23825692);
 }
 }
 }
@@ -7847,7 +7847,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Divide");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29509796);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23826436);
 }
 }
 if (isConditionTrue_0) {
@@ -7866,7 +7866,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "NumpadDivide");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29473644);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23827036);
 }
 }
 if (isConditionTrue_0) {
@@ -7891,7 +7891,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29444124);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23828300);
 }
 }
 }
@@ -7931,7 +7931,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29357268);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23829644);
 }
 }
 }
@@ -7970,7 +7970,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29326276);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23831020);
 }
 }
 }
@@ -8009,7 +8009,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29299948);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23832396);
 }
 }
 }
@@ -8048,7 +8048,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29292756);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23833772);
 }
 }
 }
@@ -8087,7 +8087,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29729380);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23835148);
 }
 }
 }
@@ -8126,7 +8126,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29636204);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23836524);
 }
 }
 }
@@ -8165,7 +8165,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29481668);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23837900);
 }
 }
 }
@@ -8204,7 +8204,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29421748);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23839276);
 }
 }
 }
@@ -8224,7 +8224,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Return");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29310340);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23840076);
 }
 }
 if (isConditionTrue_0) {
@@ -8243,7 +8243,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "NumpadReturn");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29278068);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23840620);
 }
 }
 if (isConditionTrue_0) {
@@ -8268,7 +8268,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = !(gdjs.evtTools.input.isKeyPressed(runtimeScene, "RShift"));
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29685156);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23841884);
 }
 }
 }
@@ -8289,7 +8289,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "Back");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29525740);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23842052);
 }
 }
 if (isConditionTrue_0) {
@@ -8308,7 +8308,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "n");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30244076);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23843388);
 }
 }
 if (isConditionTrue_0) {
@@ -8327,7 +8327,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isKeyPressed(runtimeScene, "r");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(22521756);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23844188);
 }
 }
 if (isConditionTrue_0) {
@@ -8360,7 +8360,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.anyKeyPressed(runtimeScene);
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29419316);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23845692);
 }
 }
 if (isConditionTrue_0) {
@@ -8429,7 +8429,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29902668);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23896740);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -8515,7 +8515,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29913124);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(23900348);
 }
 }
 }
@@ -12278,7 +12278,7 @@ for (var i = 0, k = 0, l = gdjs.CalcNewCode.GDButton2Objects3.length;i<l;++i) {
 gdjs.CalcNewCode.GDButton2Objects3.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29617780);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24081628);
 }
 }
 }
@@ -14377,7 +14377,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30098300);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24184540);
 }
 }
 if (isConditionTrue_0) {
@@ -14393,7 +14393,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30089580);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24185820);
 }
 if (isConditionTrue_0) {
 {gdjs.deviceVibration.startVibration(runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Vibration").getAsNumber());
@@ -14414,7 +14414,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29521044);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24188292);
 }
 }
 if (isConditionTrue_0) {
@@ -14430,7 +14430,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29247876);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24189036);
 }
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playSound(runtimeScene, "Assets\\Sound\\Click.aac", false, runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Sound").getAsNumber(), 1);
@@ -14447,7 +14447,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29553316);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24191660);
 }
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playSound(runtimeScene, "Assets\\Sound\\Click.aac", false, runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Sound").getAsNumber(), 1);
@@ -14466,7 +14466,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31349172);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24278572);
 }
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playSound(runtimeScene, "Assets\\Sound\\Click.aac", false, runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Sound").getAsNumber(), 1);
@@ -14485,7 +14485,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31351932);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24281148);
 }
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playSound(runtimeScene, "Assets\\Sound\\Click.aac", false, runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Sound").getAsNumber(), 1);
@@ -14504,7 +14504,7 @@ if (isConditionTrue_0) {
 
 let isConditionTrue_0 = false;
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31354628);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24283868);
 }
 if (isConditionTrue_0) {
 {gdjs.evtTools.sound.playSound(runtimeScene, "Assets\\Sound\\Click.aac", false, runtimeScene.getGame().getVariables().getFromIndex(1).getChild("Sound").getAsNumber(), 1);
@@ -14934,7 +14934,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(30176340);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24197956);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -14997,7 +14997,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(29521636);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24200764);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -15178,7 +15178,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31279836);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24209124);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -15272,7 +15272,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31283908);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24213332);
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
@@ -15935,7 +15935,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31318156);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24247556);
 }
 }
 }
@@ -16042,7 +16042,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31321900);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24251300);
 }
 }
 }
@@ -16786,7 +16786,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31356364);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24285620);
 }
 }
 }
@@ -16893,7 +16893,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(31359924);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(24289180);
 }
 }
 }
