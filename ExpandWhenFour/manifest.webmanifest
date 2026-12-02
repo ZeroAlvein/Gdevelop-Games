@@ -3,7 +3,7 @@
   "short_name": "Expand When Four",
   "id": "com.ExpandWhenFour",
   "description": "Click on pieces to add dots to them.\nWhen piece have 4 dots\nIt will expand in four directions.\nPieces that expand over other pieces\nWill add dots to them and claim their color.\nDominate your opponent!!!",
-  "orientation": "any",
+  "orientation": "landscape",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "black",
