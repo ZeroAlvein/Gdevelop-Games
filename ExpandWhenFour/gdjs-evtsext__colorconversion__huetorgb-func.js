@@ -9,7 +9,7 @@ gdjs.evtsExt__ColorConversion__HueToRgb = {};
 gdjs.evtsExt__ColorConversion__HueToRgb.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ColorConversion__HueToRgb.userFunc0x11f5648 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ColorConversion__HueToRgb.userFunc0x14e1f90 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 try {
     let h = parseFloat(eventsFunctionContext.getArgument("Hue")),
@@ -38,7 +38,7 @@ gdjs.evtsExt__ColorConversion__HueToRgb.eventsList0 = function(runtimeScene, eve
 {
 
 
-gdjs.evtsExt__ColorConversion__HueToRgb.userFunc0x11f5648(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ColorConversion__HueToRgb.userFunc0x14e1f90(runtimeScene, eventsFunctionContext);
 
 }
 
