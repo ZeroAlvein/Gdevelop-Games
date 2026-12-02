@@ -6406,7 +6406,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20503316);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(22035468);
 }
 }
 if (isConditionTrue_0) {
@@ -11962,7 +11962,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(20772212);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(17491900);
 }
 }
 if (isConditionTrue_0) {

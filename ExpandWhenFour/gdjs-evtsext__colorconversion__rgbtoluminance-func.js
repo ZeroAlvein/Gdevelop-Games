@@ -9,7 +9,7 @@ gdjs.evtsExt__ColorConversion__RgbToLuminance = {};
 gdjs.evtsExt__ColorConversion__RgbToLuminance.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__ColorConversion__RgbToLuminance.userFunc0x17ce268 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ColorConversion__RgbToLuminance.userFunc0x1262560 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 function toLuminance(color) {
     // Convert the color string to an array of RGB values
@@ -26,7 +26,7 @@ gdjs.evtsExt__ColorConversion__RgbToLuminance.eventsList0 = function(runtimeScen
 {
 
 
-gdjs.evtsExt__ColorConversion__RgbToLuminance.userFunc0x17ce268(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ColorConversion__RgbToLuminance.userFunc0x1262560(runtimeScene, eventsFunctionContext);
 
 }
 
